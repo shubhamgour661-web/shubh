@@ -1,0 +1,1 @@
+Gour Brothers | The Eventerz - merged website\nOpen index.html in a browser or upload the full folder to your hosting provider. Keep the assets folder and script.js alongside index.html.\n
